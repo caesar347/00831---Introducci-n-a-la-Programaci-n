@@ -31,6 +31,7 @@
 #include <algorithm>   // Para find_if, remove_if
 
 #ifdef _WIN32
+#define NOMINMAX       // Evita que windows.h defina las macros min/max, que rompen numeric_limits<>::max()
 #include <windows.h>   // Para SetConsoleCP y SetConsoleOutputCP (solo Windows)
 #endif
 
