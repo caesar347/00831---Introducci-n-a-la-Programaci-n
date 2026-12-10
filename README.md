@@ -106,3 +106,7 @@ Los archivos `estudiantes.txt` y `notas.txt` de la raíz están excluidos en `.g
 ## Autor
 
 César Antonio Rodríguez Solórzano ([@caesar347](https://github.com/caesar347))
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
