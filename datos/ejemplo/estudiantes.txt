@@ -1,0 +1,3 @@
+0000000001;Ana María Pérez Soto;San José;Escazú;San Rafael;20;2
+0000000002;Luis Fernando Mora Vargas;Alajuela;Grecia;Tacares;34;1
+0000000003;Alex Jiménez Rojas;Heredia;Barva;San Pablo;27;3

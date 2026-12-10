@@ -1,0 +1,18 @@
+# Compilados
+build/
+*.exe
+*.o
+*.obj
+*.out
+registro_estudiantes
+
+# Datos reales generados por el programa (pueden contener información personal)
+/estudiantes.txt
+/notas.txt
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
